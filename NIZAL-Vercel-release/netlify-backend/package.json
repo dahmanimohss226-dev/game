@@ -1,0 +1,18 @@
+{
+  "name": "nizal-arena",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check public/game.js && node --check public/studio.js && node --check public/ambient.js && node --check public/customize.js && node --check public/world-layout.js && node --check public/world-physics.js && node --check public/world-navigation.js && node --check public/world-art.js && node --check public/movement-preview.js && node --check public/operator-art.js && node --check public/operator-motion.js && node --check public/terrain-art.js && node --check netlify/server/index.mjs && node --check scripts/dev.mjs",
+    "dev": "node scripts/dev.mjs"
+  },
+  "description": "نِزال — ساحة قتال جماعية في الوقت الحقيقي",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@netlify/server": "^0.2.4"
+  }
+}

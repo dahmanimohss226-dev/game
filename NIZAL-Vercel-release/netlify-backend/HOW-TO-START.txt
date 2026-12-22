@@ -1,0 +1,10 @@
+تشغيل NIZAL محلياً
+
+يتطلب Node.js 24 أو أحدث و Netlify CLI 27.17 أو أحدث.
+من مجلد المشروع شغّل
+
+npm ci
+netlify dev
+
+افتح عنوان Local dev server الذي يظهر في الطرفية.
+للنشر على Netlify اقرأ NETLIFY-DEPLOY.md.
